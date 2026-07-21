@@ -144,3 +144,6 @@ npm run preview
 - Netdata
 
 ---
+
+### Languages
+- [Portuguese](/README.pt-BR.md)

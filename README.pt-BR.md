@@ -151,3 +151,7 @@ npm run preview
 - Zabbix
 - Netdata
 
+---
+
+### Linguas
+- [English](/README.md)
