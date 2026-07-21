@@ -51,7 +51,7 @@ export function DashboardView() {
         />
         <MetricCard
           title="Memória RAM"
-          value={`${formatBytes(data.memory.used) || 0} GB`}
+          value={`${formatBytes(data.memory.used) || 0}`}
           icon={<HardDrive size={20} />}
         />
         <MetricCard
